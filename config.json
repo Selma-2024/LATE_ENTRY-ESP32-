@@ -1,0 +1,69 @@
+{
+    "email": {
+        "sender_email": "6131@mbcpeermade.com",
+        "sender_password": "aert obum fjtx nwbg",
+        "hod_email": "selmaannasaju23@gmail.com",
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "retry_attempts": 3,
+        "max_daily_emails_per_person": 5
+    },
+    "class_schedule": {
+        "hour_1": {
+            "start": "09:05",
+            "end": "09:45",
+            "name": "First Hour"
+        },
+        "hour_2": {
+            "start": "09:53",
+            "end": "10:40",
+            "name": "Second Hour"
+        },
+        "hour_3": {
+            "start": "10:55",
+            "end": "11:45",
+            "name": "Third Hour"
+        },
+        "hour_4": {
+            "start": "11:49",
+            "end": "12:35",
+            "name": "Fourth Hour"
+        },
+        "hour_5": {
+            "start": "13:20",
+            "end": "14:10",
+            "name": "Fifth Hour"
+        },
+        "hour_6": {
+            "start": "14:10",
+            "end": "15:00",
+            "name": "Sixth Hour"
+        },
+        "hour_7": {
+            "start": "15:15",
+            "end": "16:05",
+            "name": "Seventh Hour"
+        }
+    },
+    "demo_mode": {
+        "enabled": true,
+        "demo_start": "19:03",
+        "demo_end": "19:45"
+    },
+    "detection": {
+        "confidence_threshold": 0.55,
+        "cooldown_seconds": 60,
+        "dataset_path": ".",
+        "camera_source": "http://192.168.1.11:81/stream",
+        "frame_skip": 3,
+        "esp32_resolution": [
+            640,
+            480
+        ],
+        "stream_reconnect_attempts": 3,
+        "target_person": null,
+        "esp32_base_url": "http://192.168.1.11",
+        "pir_poll_interval": 0.5,
+        "pir_capture_delay": 1.0
+    }
+}

@@ -1,0 +1,7 @@
+LATE ENTRY DETECTION SYSTEM - EVALUATION REPORT
+===============================================
+
+1. RELIABILITY (Accuracy):     85.96 %
+2. EFFICIENCY (Processing):    82.81 FPS
+3. AUTOMATION (Config reload): 0.00 ms
+4. CONVENIENCE (Model load):   948.57 ms

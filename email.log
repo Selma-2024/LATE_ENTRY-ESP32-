@@ -1,0 +1,20 @@
+2026-05-25 12:08:55,772 | DEBUG   | Config loaded/refreshed from disk
+2026-05-25 12:09:01,182 | INFO    | Email sent to selmaannasaju23@gmail.com for Unknown (attempt 1)
+2026-05-25 12:09:06,717 | INFO    | Email sent to selmaannasaju23@gmail.com for Joel (attempt 1)
+2026-05-25 12:09:09,197 | INFO    | Email sent to selmaannasaju23@gmail.com for Selma (attempt 1)
+2026-05-25 12:13:51,985 | DEBUG   | Config loaded/refreshed from disk
+2026-05-25 12:13:58,682 | INFO    | Email sent to selmaannasaju23@gmail.com for Unknown (attempt 1)
+2026-05-25 12:15:19,025 | INFO    | Email sent to selmaannasaju23@gmail.com for Unknown (attempt 1)
+2026-05-25 12:18:01,517 | DEBUG   | Config loaded/refreshed from disk
+2026-05-25 12:18:06,697 | INFO    | Email sent to selmaannasaju23@gmail.com for Unknown (attempt 1)
+2026-05-25 12:19:50,492 | INFO    | Email sent to selmaannasaju23@gmail.com for Unknown (attempt 1)
+2026-05-29 18:28:28,761 | DEBUG   | Config loaded/refreshed from disk
+2026-05-29 18:28:28,761 | INFO    | --- Email Configuration Test ---
+2026-05-29 18:28:28,761 | INFO    | Sender:      6131@mbcpeermade.com
+2026-05-29 18:28:28,761 | INFO    | HOD Email:   selmaannasaju23@gmail.com
+2026-05-29 18:28:28,766 | INFO    | SMTP Server: smtp.gmail.com:587
+2026-05-29 18:28:31,309 | INFO    | Email connection test PASSED ✓
+2026-05-29 19:28:12,684 | DEBUG   | Config loaded/refreshed from disk
+2026-05-29 19:28:17,669 | INFO    | Email sent to selmaannasaju23@gmail.com for selma (attempt 1)
+2026-05-29 19:29:27,353 | INFO    | Email sent to selmaannasaju23@gmail.com for selma (attempt 1)
+2026-05-29 19:30:54,696 | INFO    | Email sent to selmaannasaju23@gmail.com for selma (attempt 1)
